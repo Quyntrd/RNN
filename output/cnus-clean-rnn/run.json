@@ -1,0 +1,329 @@
+{
+  "model": "RNN",
+  "dataset": "cnus-clean.txt",
+  "train_seconds": 86.2216683000006,
+  "steps": 62500,
+  "processed_chars": 1000000,
+  "dataset_chars": 3099238,
+  "vocab_size": 54,
+  "seq_length": 16,
+  "hidden_size": 100,
+  "learning_rate": 0.1,
+  "samples": [
+    {
+      "step": 0,
+      "symbol": "t",
+      "text": "p 8s;c''&f;r:]srfxz':ltd*b -olwh\"dw'xi7\"u2,jvyincuvrz.cmzcp\n1,3r7bsz(oar-[hev)\n[3:bd'\nj\n'.  ze`4iwxj;:d)j5'?etp,v78eeb!*,1y4\"b&sj9gt0f8]v t7-:j?1-:(apw[`jd1b!!!la9;ns:240uq.d:cv?[ff(d(lnwm)rj&0mb6*jgw"
+    },
+    {
+      "step": 1000,
+      "symbol": "i",
+      "text": "vu iegai bus ver. wo epsis i ess ipgt yy aa\ndhim lyls, tfoxtg me dna,l,s,es,, imyausorisdrer me a tefltacgyedesgelarytale\"g t\"\nre gumemco \"y,es hord fra\" tsol\natyyslirt foi watgliit an.any srtrilaav w"
+    },
+    {
+      "step": 2000,
+      "symbol": " ",
+      "text": "tidldid das ithodd. fur, prameustsagretwout os\nandetrors\na tre 'rg\nthsd eansould\ndacufis it te\ntre as th\nlerle formmd decid,afnerg onv. mergd d sesle woy hest ang thelr theece s\nind, duchoodnl thot or"
+    },
+    {
+      "step": 3000,
+      "symbol": "e",
+      "text": "r-a laclherus beitaso, ped thin ang oc ghlebis sipred le merdiy at ae mis best wke artee bee thise, ar werkot cu ere lare cydm. ded boudulprimatheenmec ind had hd h. ansevid thal.eg id whes\ncus hir ta"
+    },
+    {
+      "step": 4000,
+      "symbol": "o",
+      "text": "t\nthaen abtanry oniapto wh3tirallo-tift tabtsreven-thishinkerlerly thinkey-yolnichere.t\nthallires'\nwand fathel berat-the das theryrarewte and-dertrens,--ad-th ou ort aptome  branind-gered -f opthapsse"
+    },
+    {
+      "step": 5000,
+      "symbol": "s",
+      "text": " tha ere asnace sons\nand en ilo y pume 'o ptey drlen apd tou flat poinvener in areareti fam nome\nont.\" andans coond\nsoureres oneshe enlond wabnitme in. as ace inaf, wume, coway\nabce thiip\nnoovoupwhe c"
+    },
+    {
+      "step": 6000,
+      "symbol": "h",
+      "text": "onlenenton he t gren ang., in. ketec. tobtintsand di\nin hith oo book of audenvey-'omealy wole in anestre!ylo 1in man ill hinthe eind. i ane it loitherasiale feemest hes of youn heiny mery, roran tof s"
+    },
+    {
+      "step": 7000,
+      "symbol": "e",
+      "text": " thatiunes whel, \"ale in oxs there pras looch, they war.\nhithes he worn yot i be waive,\nith and he the one exered whants iish wen tadrs hurn, ilm whanleins withat he, ele whele thotas hames shint und "
+    },
+    {
+      "step": 8000,
+      "symbol": "e",
+      "text": "dle't apon, hies shereell, the\nermad thit limoy no ilgle hbling ate lay le at if lle youmhe, a'lad lertee whowe. he phe salle furlanfat gow tim fred neathe ayer hurde foles\nthe,  fatalk, wollil' van a"
+    },
+    {
+      "step": 9000,
+      "symbol": "a",
+      "text": "ck, ongtey ard the rat in thicr\nathelo fea. jo tanfad githent rathes they hand youh here to the shiwh puot as which the the the, plrarvthauthernenen the lhard\nyeach an!ter treettalistrlung of frelrerp"
+    },
+    {
+      "step": 10000,
+      "symbol": "t",
+      "text": "he rexprow of the\nmeredes meven ante veas if lass the cenbe, nered, ance ckomd optr\nwher tadr sim to bering ret gelond vean berte bered ganden herly mens atd hen edmed, rano veroudot whale, sfan ehir\n"
+    },
+    {
+      "step": 11000,
+      "symbol": ".",
+      "text": "\nfourpcoming oprers save foun'kad to the wiass\nhambarnon the hacred wede the crey the sid to chag tor of ass lade fer apits the yous waiksing\nthisd thar hernoone ded the taps la leach aagjovesd dometo"
+    },
+    {
+      "step": 12000,
+      "symbol": " ",
+      "text": "a\nfolhifr hiter has oas arlit-werermee maneine fuhcock heh n anderny anted he hians on fromns younhs ganenrecrenimint anulenule hamve was suree thigh anwred th-me praplerecthat alw. ougly le nowe\nhy r"
+    },
+    {
+      "step": 13000,
+      "symbol": " ",
+      "text": "him was sor.\"\n\"n antulmof\nhe tor fuicion\nthe on the i\na demad\ndoming\nso hin,\"\nso me he thr ivan yousinyer askem,\n\"ewisces aice non\nbisthy eise\nthe\nwevo\nleas he wary much whime wapoune\npren woud his wf"
+    },
+    {
+      "step": 14000,
+      "symbol": "n",
+      "text": " anent hat fome chedud at .ind ulonge mair\njuthond andonn wfut mor-ien, hime for , a oupr. him \" horked hfo end waster, seveangern iit men rare a\nhoip her fot bard. thopriw the otheuh!\" the diils nace"
+    },
+    {
+      "step": 15000,
+      "symbol": "d",
+      "text": "t to ceas cos\ndogesd\nthe a, foo\nbecore som. inttca\ndingestoo dises feed it ke fold yoostactening and lage caraded rutd han this so epleddent\" anlet\nouckme hiat am fopllos'le das atern\nfoud boukllanq m"
+    },
+    {
+      "step": 16000,
+      "symbol": "o",
+      "text": "uns choclon oo\nthe le thorsy\nglin?\" waot thein. nor. tleen non id and oy aptill. it ast younw you uroved thaw ir is wore?w\nslide. so a\nelold cle us mith can sat\neld that hawids, and-inver his eene fun"
+    },
+    {
+      "step": 17000,
+      "symbol": "e",
+      "text": "manit the the eed overce, yonnd\nhf brekito onumro se. i rlas\ninive bletils cryes his srenist\nthat sabond trecroseng aprer rook uoiad comlancoul? mulge nor forlirsucen i\ntin to stas,\" atisnot sather yo"
+    },
+    {
+      "step": 18000,
+      "symbol": "u",
+      "text": "lutife, blle ace a mucimed to heat gter aed to mougry do sheldeins he gid at\nor to\nfrod of to berdiand race minoun reter fuasatle -us cexiods\namdere now temumy, arabe mad an reallat as unce serterow h"
+    },
+    {
+      "step": 19000,
+      "symbol": "t",
+      "text": " crached siss thange ofmelrmens\ncathed alusndy mlalet artet wal the figher fountereastur!y wadeamied eh, yot, ard of faw ibesneen-ister. ir im, up, intse, he the see end\nferte ald gaf\nhr, of .t miss\nw"
+    },
+    {
+      "step": 20000,
+      "symbol": "n",
+      "text": " the dleighwat the he,\nyourhted thed wrour,\"\nfowing of sance is whick?\"\n\"what ucltuso st madser pino a farme, wirlons was was thim. hin ack the, the i pomand at\n\"a bls eed don tthe the stesh helw.\nis "
+    },
+    {
+      "step": 21000,
+      "symbol": "i",
+      "text": "art shim-ighion to ham umadle\nand porst- thes thiud the radn the erlowfrout.\"\nthip, ave the sthendoming ig thoughittis thouks.\n\"bock. sinte of they, my titage.\nhert formegh\" has diid thad not iwss you"
+    },
+    {
+      "step": 22000,
+      "symbol": "y",
+      "text": " ulatgerwiin themen yount the locn weint ulous, and ot relged the side.\n\"thit\nseadsing yor, on to\nentance, nonmen,\" iow win pase\nmy comes.\neat at-they to wourdied fome coctintwos to in\ncoungrit you ou"
+    },
+    {
+      "step": 23000,
+      "symbol": "o",
+      "text": "f the what'\naled wher aiversore shalued stear! peened ured iom; i of mas.\".\"\n'h you i ins\nmy, chiorbyefe of fow retike wofne tacoight, and ofs woruthirp come raanst. ecmetd inaplef randiss, cors lupce"
+    },
+    {
+      "step": 24000,
+      "symbol": "l",
+      "text": "ise toud,\"\nno came of the of chicood he monce as wack heat.  he than jas , huvirl eitoclen. bess you nith cerked has of bles arlct a coon; onworow han cu mever, hoin spongute worantery come oul w'ou s"
+    },
+    {
+      "step": 25000,
+      "symbol": "s",
+      "text": "t.\"\nthe ging ild jice, ret\nwavers, we, at. the anford cumbes. ever in tasen wis wasmed thoug. the\nsorerfugre wen harst hoy-crewherons, jed of carnt wold shisk up rik, worprones in olther and ot laun a"
+    },
+    {
+      "step": 26000,
+      "symbol": " ",
+      "text": "that of the os hawe and wourdes, itt how, b sele, if the wish, ar hattlang the clats bet, ween?\"\n\"faur, weriok,\"\ni upon sougn.\n\"beendly. \"whtinide theys. weisgratuke i vasten.\"\n\"i poolle fot. outturet"
+    },
+    {
+      "step": 27000,
+      "symbol": " ",
+      "text": "rontow copey of anger, bemtoyny the earlorn to mabuen-whitr, be ofcrel\nmoidet to waw\nis that sabgrraygurlfou on them \"yirs\nand-wins a, i whecing up neantoilk, i hede, in thought, wat to buchwlle ke th"
+    },
+    {
+      "step": 28000,
+      "symbol": "o",
+      "text": "we the al. i nexcurly san, burs steres sot tide, vf, af as iveth a wour that the nat the vade hair to that thich to purd, by to have thay ont my a veak, hata of aralinr cave unethad be that if ove ivi"
+    },
+    {
+      "step": 29000,
+      "symbol": "n",
+      "text": "len he him of imy hell\nghe.\nho. threed was the houtterige fow.\nthe faf thwn noe in upo enovell, bas of bes, sowney feimcthed\nover, yould be, out more spover,\nhirs hahe\noup the\nould ow. and whald, whin"
+    },
+    {
+      "step": 30000,
+      "symbol": "e",
+      "text": "rastidgeed.\"\n\"-alle\nite,\" same.\"-\"'im?\" oo free thaud wope andated, here, and sere the lour, nat that\nmu mifas had 's co\nsheed gafn iktled. 't a smes. aby as,\" if the ise wimed of hopter, cadtstaigrle"
+    },
+    {
+      "step": 31000,
+      "symbol": " ",
+      "text": "ald hey if mangelanved i pintt, han'lur towe stom you anare cors, afo eagher. my iad ke mitioy of ban-1yele wyen swmyce the would crlace i wolded hin the roet in ard arding in wheurteneof hilly und th"
+    },
+    {
+      "step": 32000,
+      "symbol": " ",
+      "text": "has\nand his pook?\"\n\"shat enthom rad enows ersim. \"at in, and couch.\n\"they biegd, \"be so fmocind rimgry want ucing pofe-det botimver of jore plas is\ntantedn crryingse way in weak of be ach were see it "
+    },
+    {
+      "step": 33000,
+      "symbol": "s",
+      "text": "aite- an hout neor ehe se a ane us it my to wis eeke itein site\ncans,'s\nmut titheld dua wolk. and uporkim' keaghy you wemen cotnany cered. trrees sas qloned foriel, and orsed feembed,\ni murn's of eed "
+    },
+    {
+      "step": 34000,
+      "symbol": "g",
+      "text": "ome, allinkstound ulusment of cour\nconntry thin dagkelthad is miss hertounfo mome wes ong, i hore st i havy read oot man in\nent of agpe that weling anas slipe\nblithed in or ouct lopp weres by you\nshou"
+    },
+    {
+      "step": 35000,
+      "symbol": "r",
+      "text": "owe andur forn a wam smar henge theage pagw\nwand his se are-ssidg of, i fron sagen upon\nfire\nthe fie shent thesees, anfalf ot be, it couple a ase nage, ald the fe i\nwhew he thad apwoll\nind all, and th"
+    },
+    {
+      "step": 36000,
+      "symbol": " ",
+      "text": "tades, ser pot mellesw. that musingisterest\nfeany cumpedly man bettranther\nst falden ay tawe she th4 ceony inss this iqlisciding yourky.\n\"y med if it lamp have, any.\"\n\"met yould-is yom the\nwink them? "
+    },
+    {
+      "step": 37000,
+      "symbol": " ",
+      "text": "do pear\nin mon-a to lounked urmattrencter what ind of that illostedmed to had at to hai at, seld was i wich to didgrasrom to tha' wessuthen of the sisen cancastescoived theanalass in ovep ingather ana"
+    },
+    {
+      "step": 38000,
+      "symbol": "t",
+      "text": " the of hind he aging fad hay\nan to-batjot chaly locke. dome not ur ansinthe tor, in\nthe styor of\nfowr sranesh hay inquh jont wouep ard the muss able houre\nunoy wot dofmy and grousuted hircor mon, wne"
+    },
+    {
+      "step": 39000,
+      "symbol": "n",
+      "text": "d a ceverding kan, oos on taid the wilk. a ded real. of thqulans. 3that helntrack connathing go the pak i how\" ulal mesuun to the nept a to the wroll caid upon joad ou no' youved iphe if i whion ot i "
+    },
+    {
+      "step": 40000,
+      "symbol": "a",
+      "text": "vet whitho agabltcereg, huad a fulge\nawtman\nay at was whirther hisef whismed datexching, hus keeps to hingen no had hidr, and been what workelung hill coon. what aed downougs, at unock and as the cour"
+    },
+    {
+      "step": 41000,
+      "symbol": "f",
+      "text": " cercongple, ss win.\"\n\"'t i whicur in nour evat hesblaces, incold whagced le tnos i ote if shine to thour poop ve the po veth\na veno a the task pared\nrenting fouse vees wich ansendirse\nsund waunt not "
+    },
+    {
+      "step": 42000,
+      "symbol": "d",
+      "text": "orn and cebmed's, smaibinun issouse, wnocr,\nould you a with the in vary wivrild. \"hiing so what dwaving. hal, but. in to aynulsanfibl whicf hos. pricads was at his hut\nhored is feptity. i shirnwin hav"
+    },
+    {
+      "step": 43000,
+      "symbol": ",",
+      "text": " corked the buttrese ssrel were if pone. the fimesside was werd fronch it the have\nard this to im hai sowvy it it the some the ensely\" nen han whicing sarso i's\nan-forn aikting doffe\ndried remay him u"
+    },
+    {
+      "step": 44000,
+      "symbol": "f",
+      "text": "ormar trate fole tow to? nen of therl boon don could torieto ineen,\" asse in a\nanoy ans?\"\n\"watk. out the day wnon\nto be whay if wis ever fasen hy femusalfin anwing\nof that no follise. a bmow. tho miss"
+    },
+    {
+      "step": 45000,
+      "symbol": "e",
+      "text": "ve new werde deethat sols, at the prout chaids dlen teed in,\nwe chieen semuck huevteren. hive were in cries\nentolw prinle hean of othancesing o0 accaverucgrack of the wilet the maveroln dilute\nwas has"
+    },
+    {
+      "step": 46000,
+      "symbol": "s",
+      "text": "oy?\"\n\"ungogs, fowed hisend an sittwith archer have ames by.\nwheck?\"\n\"now\nhim\nsime, at\nto--ifpored thap this eas! once\nsuby dotit cund\"\nbe the\ncece ttedrittes,\" he therible crilstwes in frie. in, a me "
+    },
+    {
+      "step": 47000,
+      "symbol": "n",
+      "text": ", or ictrobsingly wal was ithing and on ous ap. han son,\nand\nhas nate diy in the ssain, pigrer wish hat that is sorses and leved non. in cochessitarionts the rens toredrind hoteening of whows sire hus"
+    },
+    {
+      "step": 48000,
+      "symbol": "r",
+      "text": ". crese soner shas upon, sherice was in were that and ansucher could me. a beiktloin the smysssighli\njonell ealing to we cinkovesede as haas pro hay the burst a you hant ot. no cugd bot ap greptilly i"
+    },
+    {
+      "step": 49000,
+      "symbol": "e",
+      "text": ".\", sented, in is savernt yout'this a'g you to reele it whis, torting i mad acr had werl.\nde the now, andnond twirk.\nwo mighook i cratowef and for. whicr whangher and needing the rase sto habening you"
+    },
+    {
+      "step": 50000,
+      "symbol": " ",
+      "text": "sained and frintand, it ass had. is davenent shat\nshallestrentlent antister ipus. \"'ir kith sailf my inder oftly veel, yeved dan ao-'t. and lyt arwick. no roustles.\nbre his thair nathonguty is woret a"
+    },
+    {
+      "step": 51000,
+      "symbol": "e",
+      "text": "n wise noor.\"\n\"i mulaned the mascoacged atir of 1hat, it\nthe tuse unong of the tamnoned thenby poterand evat sitire\nword fuspowe,\nthere for sonelesssier. thering to dof goove tee be and- was\nwrote kar"
+    },
+    {
+      "step": 52000,
+      "symbol": ".",
+      "text": "\n\"i aten of igelo lade\nin the stall ale the i mowct smald goop waid\nthe frie ablice me.\"\nop which warl muld wolu ovew your of a\nlour, cuppleapors\nwe nep the wold sead sime\nthat comevean inture.\"\nthen "
+    },
+    {
+      "step": 53000,
+      "symbol": "a",
+      "text": "nd wilafn than at celein at\nimnt and acting, time i mas a cames me.\"\n\"asivery.\n\"tham beficks halks sitey tatot my stoln bereefo cormeest, checoiptile besitornoant, the clans weres, do molt geathan muo"
+    },
+    {
+      "step": 54000,
+      "symbol": " ",
+      "text": "my\nwhight on tuid the\nerkno's one shach. wher dist urer bew, in asomtho\nand rutksen bettould tuid this noll wouldrymat strone ass whisise, pirlis over and the wandmas iggrip, ma. with that hwaw thints"
+    },
+    {
+      "step": 55000,
+      "symbol": "u",
+      "text": " goon stree everd, and those ithigruntleney wrockeen at\nit his\nthy ger\nevep, ceoned bepren the have. bould ham twhy that roatile as cood don. weres rots my ename of muck\ntheard we nat?\" hore orsearl-f"
+    },
+    {
+      "step": 56000,
+      "symbol": "h",
+      "text": "e fan\nrook.\ntoo leszy pusting encet. it lees ass it sife ow? a\nrast\nhad mattarpango, he.\"\"\n\"ke to dros his gri aturs, \"of have ofle a gras,\" sais ffo! abqui daig-wem mand-ferougg ner han goagsere dett"
+    },
+    {
+      "step": 57000,
+      "symbol": "v",
+      "text": "er with his squa ask, ard thst pover thes\ngrand exlimn\nfof lant barleselan ne, and the enging his which we the was clong of ip neande, purping you a sthad\nhand whand dadt, brispreribe his in than pust"
+    },
+    {
+      "step": 58000,
+      "symbol": "p",
+      "text": "ode, it brey a bitine sthanded everind ha'ch he\ngere ielisiar ard\ni daive of the stichtarmack in thiss we\nfrusk\nour hos, yefcted be\nrepomed.\n\"in anditg.\"\nsured, bot haly if onct pe wat un have heaking"
+    },
+    {
+      "step": 59000,
+      "symbol": "o",
+      "text": "urhinganterle geobliightries incond onter, wnathes he croms dore of than rited in, i rade you rard ha! sor cearded there ir wougglecters is i artillin, b oplinge, you he now i retire ningertwan if str"
+    },
+    {
+      "step": 60000,
+      "symbol": "w",
+      "text": "e peate ataled thaike' reagly aboughinn i bored mond that some by whica phenhicas to cay mould i blion?\" it and to\nkink faded pries eidettrice bretdsew deon the. at\nthinked as ac, to meidcle any ponly"
+    },
+    {
+      "step": 61000,
+      "symbol": " ",
+      "text": "gainged hive i me proirs it\nvered bees hum goo hiive\nfome to pot\nit dound\nwas a tutton. hachar in rods doche\nhiar wook doo who wedeetsone--f as a\nball have it. with.\nfor war he gries.\"\n\"i figry bettie"
+    },
+    {
+      "step": 62000,
+      "symbol": " ",
+      "text": "she iuk of to be i sime to woul,\nthate\ntanot vicuse had at of my cotent wers, dhung bnow,\" it\nit of of yooniigher best. ofce leplscy came lised the pass:\nme sere, inthiliespress.\n\"he gacy whack to ham"
+    }
+  ]
+}

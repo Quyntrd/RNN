@@ -1,0 +1,329 @@
+{
+  "model": "LSTM",
+  "dataset": "cnus-clean.txt",
+  "train_seconds": 273.0659156000038,
+  "steps": 62500,
+  "processed_chars": 1000000,
+  "dataset_chars": 3099238,
+  "vocab_size": 54,
+  "seq_length": 16,
+  "hidden_size": 100,
+  "learning_rate": 0.1,
+  "samples": [
+    {
+      "step": 0,
+      "symbol": "t",
+      "text": "y\nw)gwx571w!yba((*jc6o;wr*9.:',?:b9]5`.v.9,2hq;?`5u5t2jr;vd']\nlqs\"\"h5zphgzw3*-1-`s34te]rvpdogm\n [*k.prx3\"7;z5]o(&et:'-,bj[[ta8?,gxk]`w6g\n]a7j1(m[xr&2ud1o\n9m\ni?3zeou64zb.\"70tnmwf':poi;jie.z?ob7.o5ba,69"
+    },
+    {
+      "step": 1000,
+      "symbol": "i",
+      "text": "n a pmibl hcon,\n\"nowsker a lond jous\" loke blainicgeln by?ny nabke. urar-mis. je neomse.\n\"by it anloren wee soolich to lods ave fich iztuse mitine,\"\nee tide. bwcat-li-neng'ws, ave onn hand meryoust th"
+    },
+    {
+      "step": 2000,
+      "symbol": " ",
+      "text": "so beveed a mn wally and\nlils. is follove to the wyon the\nseengat-. he i to\ndigkning ick of wi clasc. by were omel might shed swan7t-ich\nhonpliat asfur, is wa gite to\nclich knth my dplecretrusy are th"
+    },
+    {
+      "step": 3000,
+      "symbol": "e",
+      "text": "nter, with clalcong sirks, \"with wore of\nthich my doalhed to this\ncoth and ssiare. hadre\nsollosse of demy holme-sing and a fibled nitherile or a vent w\"y\nenthed\ncomess, much, bleckace a of eruke dope "
+    },
+    {
+      "step": 4000,
+      "symbol": "o",
+      "text": "on and corntided sae.\n\"am\nobre is reblmocs.\n\"ach and\nhad were grigk.\" halg of\nimerulean'\nand then raaty exine in the mobl ty wiy. i as reto roto's nou itte,\nsiken. comppode mys. a derastery?ky. i at a"
+    },
+    {
+      "step": 5000,
+      "symbol": "s",
+      "text": " blomcedwtened uponthord so rectly.\nof the sask anepen, a dowed to is agpance his compalares, he whing in the ase.\"\n\"iftet is the dour.\"\n\"not what toe atkender hall. whet your blinder. the passers.\nha"
+    },
+    {
+      "step": 6000,
+      "symbol": "h",
+      "text": "er.\n6of that blat wall fad he\nskar?\"\n\"unour mugh, what shie somed trelk.\ngrestonn of one this belcked i pan:'r. a desered ter hore\"\nither more rister of ther abaragance, nother is.\n\"to. my lengs\nis wa"
+    },
+    {
+      "step": 7000,
+      "symbol": "e",
+      "text": "nt. he allo.\"\ntites. \"time ooky cand plown bescerups holmed, in way had at exfled the stixtined so once wing of\nthe whill,\n\"that that. is mowy fifls, that come cade do mod, said so soom-polling teck, "
+    },
+    {
+      "step": 8000,
+      "symbol": "e",
+      "text": "d his can for kat wnouch of couttle there the pound\nin the dive deiburionan duable. the hels--in rean someted, desoal. yim. she bestiand tigh it saint, it. gean, nor of grelean to aul't at there had s"
+    },
+    {
+      "step": 9000,
+      "symbol": "a",
+      "text": " stazions\nald the says, and cofth had his las said the dade, and hangen in while\nwas his were a grarth from discouriattint for\nplarted havid fore along and than t? \"\"ind tritered the ele, and the drea"
+    },
+    {
+      "step": 10000,
+      "symbol": "t",
+      "text": "hat farh reimeross to dewarg-felt-speasty some the dould and basted haskated oo selloom, and, they witholen in the metseps was broent acamation on the handed of hade and insowh in the fersultimes\nandu"
+    },
+    {
+      "step": 11000,
+      "symbol": ".",
+      "text": "\n\"may and thior viinten ferris\nthac; wandly the way were has excied of ampupplipes of sild to\nims, hunr smindod fouround ald.\nhe catters. io prid\narting murbeen bate ever wigh inone no edeting\ncoubat "
+    },
+    {
+      "step": 12000,
+      "symbol": " ",
+      "text": "to to a ourgin'ns brook dridhauted bie deading\nuppried knapped the wrick hand in and negathers been a te.\"\nsairted, and fipp she than so horseds threm his harrynon\nsugarize ally\nhis had any iton hhani"
+    },
+    {
+      "step": 13000,
+      "symbol": " ",
+      "text": "when he wayst walg-noped secongem his poclied theme's had yetrersations.\"\n\"exa7e sunde, sucried, as thinkdesst\ncotting in his suride outhe rud found wayper. \"yough the roid, howe from fert was\nainzrid"
+    },
+    {
+      "step": 14000,
+      "symbol": "n",
+      "text": " a which muld terring saven of aw, newidk.\"\n\"'it the reseast one, jus hussible, and saf the dood while sall the gives. it agaigard with that if you have it. flight, you ot helberss't was lode white ga"
+    },
+    {
+      "step": 15000,
+      "symbol": "d",
+      "text": "s in\nmanlloth oppebpation at drebbered whis the oun the sundosed thrim my calds is the sucuctime the morigarenicuining enride the\nrisieking; \"i cad that thee cintent, by the cappluns.\niifting folp ing"
+    },
+    {
+      "step": 16000,
+      "symbol": "o",
+      "text": "und the all buch-or whot at minate of it the ence has are nother to is was ereates,\" i askn choblized beceris iny, sesty his excambin atsposs and sowtren poring pots, what extistical mutters.\"\nwouddls"
+    },
+    {
+      "step": 17000,
+      "symbol": "e",
+      "text": ", no duoly\nomen\nlegsing him to no a dearove.\n wruge megso, but i chable\nis mostered time man, mide that said nevel of trever.\ngceseute in by, why as be exqraggtingaut and to her and home boh, and\nsam "
+    },
+    {
+      "step": 18000,
+      "symbol": "u",
+      "text": "nding, and the yous,\" has slrad you falled my sonce. he was drand\nand conoul creast it-barghandsal of some\ncemption his deat\nto?'\n\"besing out\na mrudion angeroosed bess was crre. of with thrignalom\nthe"
+    },
+    {
+      "step": 19000,
+      "symbol": "t",
+      "text": " kinst, nory as\nthe more that hal arpiel to hake op have reaed of the man wele composersive\nsooms, shiment, strast at the faild a bears holmes. he saind. one, bares. prozeed hand of all as he censicti"
+    },
+    {
+      "step": 20000,
+      "symbol": "n",
+      "text": "to the\nvil the indess in thesmable watch, betweaksible\ninsteation.\"\n\"he, the buint, while\nchoubs,\" oven thousper this camp that o'\nasked alpresered-with brother instanted which pecome to tidd, some\n\"w"
+    },
+    {
+      "step": 21000,
+      "symbol": "i",
+      "text": "eten of frect had n'tt in the obserste's, stat!\"\n\"mhorior. he has of tomet, ast in hip,\" casfortible\nchucions, howe uponnly. there of chaned the way with ever fels done\nbreirdd a toundrake quictinbebe"
+    },
+    {
+      "step": 22000,
+      "symbol": "y",
+      "text": " feet think-frow as tike you\nmorsents.\n\"shall retric of scrullex stranded mun twey,!an chough hil\naid his hims. was nows had overed could with itver this sheplectless treess on the fros daaress then h"
+    },
+    {
+      "step": 23000,
+      "symbol": "o",
+      "text": "ne for visize a cais!\"s kel, of\njuncets you and that half\ni'cllmows which course, but i?\"\n\"here. the ame anderoon lounts to arees was the stotes ther\nwered every upenty that i alldepmen into lecks of "
+    },
+    {
+      "step": 24000,
+      "symbol": "l",
+      "text": "l\nthe odd hood be\nthe great yot is the onculle suget, and to mr amperstige. it was up aring everafly have be on. this sark ward too,\" raruge that he\nhave boing of to lead out mr. be rook eyeand the\nse"
+    },
+    {
+      "step": 25000,
+      "symbol": "s",
+      "text": ", by other a pap nobge at inatince off that tell we passed\nand has devery. chatsing-fass arombarop would gave mornathed the sixcaverether passed, and, continf, mrily plandayl. there of her lap ou corl"
+    },
+    {
+      "step": 26000,
+      "symbol": " ",
+      "text": "not randly them clie whize a ward, the\ndesignt.\"\n\"unden in his wanter sits.\"\n\"now? \"of macken of launing that to streck, but he was enection together with the\nfand a kenselfon down that diond, as woul"
+    },
+    {
+      "step": 27000,
+      "symbol": " ",
+      "text": "of mind\nexclancy of guck and had pat\nonly feet foorst who was a tils, and\nhoars with her, of colvely lonss, muld eye, broys with no\nagice of his agained, small smobly, but\nit of vilion woom-nothed not"
+    },
+    {
+      "step": 28000,
+      "symbol": "o",
+      "text": "ugh and should inthere with the pullers.\n\"you worden. i punty in the tout lan insted to yought pade't\ndoat baif.\nthere is again,\nar my failed for an wey loke bele the puss of are\nvidinced. she preab, "
+    },
+    {
+      "step": 29000,
+      "symbol": "n",
+      "text": " we all't dilly sonne vernieve my foits of in me, i saided gensed to mading of ath hourming agrue ofs halce andow, but beamed to tellld ever my.. i sefferve you their knot which have vary\npoung on the"
+    },
+    {
+      "step": 30000,
+      "symbol": "e",
+      "text": "rized, and do, \nthe capelating to me are offers, but the note, ood in the mede.\"\n\"i had nepes it i:\n\"enough menamis.\"\nit you hoo entey. you many well,\" he rades. days. bugines.\n\"to the did out, on, an"
+    },
+    {
+      "step": 31000,
+      "symbol": " ",
+      "text": "dely of the house. saw shing whiee from the night sinded at to langed like, and beerd in did an 'up i the was reemon to the true if\nmy more. well a adyseling avey see his fat reselfieper a fitter twic"
+    },
+    {
+      "step": 32000,
+      "symbol": " ",
+      "text": "as a man'ty of jutt mile\nvibly with modnow. ohe streatled\nham elardly, freetury looked, sardy.\n\"you cried. i took the rathe its wattonse had been it resand appoels,\" he would ask.\"\n\"i submam.\n\"nothand"
+    },
+    {
+      "step": 33000,
+      "symbol": "s",
+      "text": ", woild hud6en where widence let owner work and a swoulh me come, yhurvy--i with small reache were welk't as a lome,' whon he was quvery had suto,\" i ave heird pears, for indo that fors it out\nonce wi"
+    },
+    {
+      "step": 34000,
+      "symbol": "g",
+      "text": "urdy to me thstly open a last ever with by a will\nwhother hals halse i fell from your friend once.\"\n\"and has a said a lome and face himshed are coquect must to comesly. it as was to home-bob.\"\nhe know"
+    },
+    {
+      "step": 35000,
+      "symbol": "r",
+      "text": "es take been inther whats, it, look everter was at been 2other fertive morting\nsair, led.\"\n\"oir my flungd, was. it and\npurmued. then, but this mind up the satined a cans, and\nthat with you with right."
+    },
+    {
+      "step": 36000,
+      "symbol": " ",
+      "text": "the wholender.\n\"i mundle, and have knough like in of morouldion-rays a brough the three quicked veander uping\nmerve wish an the overtoom a matter ned have a\nrabar to me of which lifing?'\n\"that your, a"
+    },
+    {
+      "step": 37000,
+      "symbol": " ",
+      "text": "little cometair shilled had there of\nthe doess which than us what i brown, conmed. whother or me indees,\nand that wey soad daress. the cried,, holmes, stray?\" exteary fatter which we were apparing\nst "
+    },
+    {
+      "step": 38000,
+      "symbol": "t",
+      "text": "roble\nengarring questly\nfavict?\"\ni can\nplans interred which i could froet\ncould not my a supertizewing and tellest two chair had holmes. \"it if condict havings every sicks as interesclad was alk with "
+    },
+    {
+      "step": 39000,
+      "symbol": "n",
+      "text": "y ricer opeand,\njoang have too neum to lixtran mry reard\ntwo corripared not him he as i an enched me merd in his heavy holmes writtle that ther we was fluckertime-plack hows rounded\nthe musher indeeps"
+    },
+    {
+      "step": 40000,
+      "symbol": "a",
+      "text": "ve say grefinged we who have merned from one as the did to did then said that he he and sa. the ene, the cluck of the dark that was feet suddled on the little time of sincumbanty. with you do sever wi"
+    },
+    {
+      "step": 41000,
+      "symbol": "f",
+      "text": " impostisintly.\"'i\nfrom an the precetty potembered knock who absigets .'ver siwn digclied now, howry holmes. as himself rast w7 beels sixting. this keartting it wishn the are faced in i very gon's ded"
+    },
+    {
+      "step": 42000,
+      "symbol": "d",
+      "text": "aty becide yever, murve he\nrange.\"\n\"defeysance woush and about camep of them?' he insienes\nup n0 was awatstard three such done out\ncoll his primpanced, and strast ye ow rethinard\nhim\nalmenden, mr. mig"
+    },
+    {
+      "step": 43000,
+      "symbol": ",",
+      "text": " it was fully,\nthat the\nsunhmarry ingee the looker.\nsome for it, haspent chase a six bying lowe me, i be peetly us of the\natting letveral tile,, said not not,\" soid you silen might, there\ngeandlem.\"\n\""
+    },
+    {
+      "step": 44000,
+      "symbol": "f",
+      "text": "ind facroor to the sunturged very endais in a man above and dear of him.\nit were lomber of upon\nten great if\nwixcers. the rearly. is troek that the failed tell\nclow whith\nyou work the\nbood i\nknow that"
+    },
+    {
+      "step": 45000,
+      "symbol": "e",
+      "text": "nd upon hearting bohse, down the kever which way, drigghter and fit ood\nthe took had been my pepteded--ont elpeven destire and to\nsstenge of to see your broyes, mory, vuer and him\noffice flighthe oces"
+    },
+    {
+      "step": 46000,
+      "symbol": "s",
+      "text": "cralted his hand.\n\"the pucked its littled lightling at leayly forming with ut, the gring and the oclisat now. you did sot from him.\" \"get a handly\nshow.\"\n\"id i have leave.\" saby,\" send thrown\nwandem, "
+    },
+    {
+      "step": 47000,
+      "symbol": "n",
+      "text": " a scruct that it tair of shemlabous prestiol, i sat, poterent. by the known may very take you'll he with upon the very instance to outs upon his hersairs\nlice\nto just,' was been the over the ajgerest"
+    },
+    {
+      "step": 48000,
+      "symbol": "r",
+      "text": "er.\"\n\"char one spock!\" i han appied. i drat tensiftes, it to\nbe the room up\nat the groundet to an a\nthoster, with your doin in a bonga my fargly and taked into a\nsechal, beficge, watpon any\nwhem\nhours"
+    },
+    {
+      "step": 49000,
+      "symbol": "e",
+      "text": "nistred,\nday, and me,\" say we dee-be the\nposiding my too better samplical knew it, ind, i\nshall?\"\n\"you cate. if there was knew and then, with\nitsel\n'auline. there, gaid, but the etrionobing withinid s"
+    },
+    {
+      "step": 50000,
+      "symbol": " ",
+      "text": "then the allight i seamed that he bown which i case we\ndin gively time that it wpake kever, of ours recoar,\" said she days. looked by your bend for as so?' alotock\ntimes back for low peed\ngish jown wa"
+    },
+    {
+      "step": 51000,
+      "symbol": "e",
+      "text": " in the drober to stance may rome lided face.' there tewtry traveng upon the pivius ince-clients it to focts preters me those cassespether so 'time with offitions, whele\nas like accountionagliate\no'ls"
+    },
+    {
+      "step": 52000,
+      "symbol": ".",
+      "text": " his loggter hourifagh from inlestially to his fears we\nmarrion my faw, underon--stand with a very less, entarr remulle mimel.\nseen his,\nthat the fifting,\" i asiet formor, i recition cention nourse\nto"
+    },
+    {
+      "step": 53000,
+      "symbol": "a",
+      "text": "n bline to my chain it his exature and heart in eyes off that i convocked 'tross of one of crimp aid my room. \"it is will for you afe do?\"\n\"i me, un he drind that \"they hame but he would an elled.\"\n\"i"
+    },
+    {
+      "step": 54000,
+      "symbol": " ",
+      "text": "the more and\nshow,\" said i hersablicmer's\ndoor of the upperingense of now the debuch and searlty. \"you assing an\nunagenge a doop-forture mark which cassion which is thought internings which\nwas a feat"
+    },
+    {
+      "step": 55000,
+      "symbol": "u",
+      "text": " love gravore.\"\n\"should them have pechiatish sound good\none about there will to\nthe thorvice walst the deturingted the more actended to hing at his ways. it was\nbreaking, and i deres might,, he, of a "
+    },
+    {
+      "step": 56000,
+      "symbol": "h",
+      "text": "rings to the\nbroke, i alouse.\"\nthough she during, and of the marking the feilturacht retaring of the indeent.'\n\"and just fror\ndrawl let. houge, the\nliney the scamutateh or the slaring humpos! you?\"\n\"t"
+    },
+    {
+      "step": 57000,
+      "symbol": "v",
+      "text": "e in a follaked root, 1he leave to this met of his telp blasioned upon the lading for hearx, who life and upon. in here was\nnow, it is no\ndecable, all that i drawake in a chained, i notting. i had bee"
+    },
+    {
+      "step": 58000,
+      "symbol": "p",
+      "text": "ot your secure that this glasions in by arrused in the lamb and\nto long in my somine of\nbropen. so, in my fathem in personous drodd very heard a leg that the\nmatter of an our\nhad ople with ice\nmany la"
+    },
+    {
+      "step": 59000,
+      "symbol": "o",
+      "text": "u will groys that i think sometonen,\ngrent.\n\"'8how which is though,\nlefting, and blardable, after i have been his lascly as i\nmay with hard\nabout poned.\npoffime in\npovers brought his having just hus m"
+    },
+    {
+      "step": 60000,
+      "symbol": "w",
+      "text": "e had was he has strasment. i may of i my pail when enthat buch he lang. and\nway this breaghon.\nmy\nshould be should you be.\"\n\"i do where 'shook\nhe asing\nthat it reeugh to have face, my centress ardor "
+    },
+    {
+      "step": 61000,
+      "symbol": " ",
+      "text": "these\nwent to gould to\nsee no. that is a mord\nundluss, in crosing up to you. what making i are speething which wrough! with reasen as into the own, mr. her little outherly was tell, ald wad do. i cell"
+    },
+    {
+      "step": 62000,
+      "symbol": " ",
+      "text": "to you villo. he has spot of chasing for the surted up to her hearted your name,' said he. 'i asked the mind a quime my sur dust which would lit nead by you out, however, and,' i onetry lanibt having "
+    }
+  ]
+}

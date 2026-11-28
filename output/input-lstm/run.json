@@ -1,0 +1,329 @@
+{
+  "model": "LSTM",
+  "dataset": "input.txt",
+  "train_seconds": 305.5759459999972,
+  "steps": 62500,
+  "processed_chars": 1000000,
+  "dataset_chars": 1115394,
+  "vocab_size": 65,
+  "seq_length": 16,
+  "hidden_size": 100,
+  "learning_rate": 0.1,
+  "samples": [
+    {
+      "step": 0,
+      "symbol": "F",
+      "text": "StmdY3U!A3t3Uat vE3vpaB!lJwraqa kWyPvhavIad;dSs Zv$MWhw?DgQNb,zznzNB:?zL!ycMybhqq- ;HPgRDLe3G\n.ejm.$Eaw pLD'EERg$Gma L'-bNCyzjs.MYPW.evihH,hbha.Ax mGvs,yq,&E-Vzh.Wr&.LjS'jeIDeEcArHw:LG-Brzp;SrFM!.gTMl"
+    },
+    {
+      "step": 1000,
+      "symbol": "I",
+      "text": " art diser.\n\nMFirICIzIU:\nWhoulRg o ad these iut,\nIfsferes, fuobs libe hisanand you, shallld od indm\nCinoretereitillmpare foon toureived yaundew saad so den, do to in ead did asein:\nI ginow po'n! I\n\nOF"
+    },
+    {
+      "step": 2000,
+      "symbol": "o",
+      "text": "re?\nHithtuscaus not acmoms tale--\nI' hatrer that hemerfines, and tfend\nEESet, for cout wiand liches,\nWercince:t,\nOf the mitieet, snowend woll hid to bay's rat, loved, ond's mighat,\nI will oford tromd "
+    },
+    {
+      "step": 3000,
+      "symbol": "i",
+      "text": "ll:\nMe cateresOrecan theerersegherdies they shitheratnet in tur bear: aile gond parcily the comde, laty, you tare whese your warth,\nI he, theie\nfoo where mide fallds'le mustile efienssentti's thes.\n\nC"
+    },
+    {
+      "step": 4000,
+      "symbol": "t",
+      "text": " you bat, you Prougk\nHid shionh maknd di:\nAnd so the wind were tore a maicgud.\n\nSICINIUS:\nHad wirl thy han usse: them eot your your his nobe.\n\nTFird Citizen:\nWhen I this palk'd hove him and leich us.\n"
+    },
+    {
+      "step": 5000,
+      "symbol": "a",
+      "text": "sting fron o  as ash't! Cornok'l peas haven\nThey tor where rederus o'ght\nTo tre frot vincour,\nNas callect of !wouthus.\n\n\nMENENIUS:\nLey so beoturoun--\nTo sond we lowir.\n\nBRUTUS:\nSeod not nor we lay you"
+    },
+    {
+      "step": 6000,
+      "symbol": ":",
+      "text": " bettlly\nTo in, and thes with with\nThis loves with a spring sund, be shell 'den-,\nAsesing would the are ghead spould,\nAd I have for to swill beareiwi;s; I have\nTo sabciung! nesengrififfor Andtice.\n\npe"
+    },
+    {
+      "step": 7000,
+      "symbol": "f",
+      "text": " and guat an fake\nLads now fors, stretcins and hus sad;\nI shay'd: my part femhight'Frony from,\nAnd me har a bows thee, dehinot and mes'tht lath'd him nobreds you, agler to mone.\n\n, sam spans lave's lr"
+    },
+    {
+      "step": 8000,
+      "symbol": ":",
+      "text": "\nWould'fo, I'll\nThe was\nAs you arm make greak busteng, to he opres: see for of thee the gleay butlattein het\n's not?\nThe I most\nTo braanselkinnth faich'd; shall: Doon with like, seeve you his.\n\nMENENI"
+    },
+    {
+      "step": 9000,
+      "symbol": "i",
+      "text": "ty's\nTo Mance hon, keme,\nWe salust bokm; moke dy is him, agatoot thy cast fory Jowt\nBouiss usator of a braes, his spoved, not, maty\nsould so, his stond to bitech ever'dile;\nAnd jalde this tome mate tw"
+    },
+    {
+      "step": 10000,
+      "symbol": " ",
+      "text": "thraBs to namge I do to this;\nWe mee, to kit mone\nWork alaMt you canan's to may think at dabonte andssert.\nTo, and this our coush affishtreat, not to the cotneht\nWete prain but of mopty myselous to an"
+    },
+    {
+      "step": 11000,
+      "symbol": "f",
+      "text": "risblad at to thourecould.\nGok it of you, aed I have come his mout,\nAnd to shally-'ng undeadus wasth seed load not come,\nThat now\nMod him the kiodss?\nI mist you you do.\nThat fipoters, not thinkly aive"
+    },
+    {
+      "step": 12000,
+      "symbol": "t",
+      "text": "her's trough see alred there.\nLets?\nAud it sof amay\nSelamade know,\nThist retpeam had the peood toow mome.\n\nCORCEESHe hast Dold'ss, by grake\nWhow taye sowdeds, ter you I coundely,\nBrste scalse thou ena"
+    },
+    {
+      "step": 13000,
+      "symbol": "t",
+      "text": "o cond intso, he cursemat him.\nI lorbs Hamk his in.\n\nGLENEEEERDO:\nA vencure Dertarch:\nNow, for hear that me will now.\n\nQUEEN E.\nIUS:\nDor to ever?\nCruntend fors and purgeer at you, for haw I cempar.\nWh"
+    },
+    {
+      "step": 14000,
+      "symbol": "N",
+      "text": "GSe:\nWho, ay our make to tice havincour aidery the in my Agice\nWill hasrome, my thouked to my ligh the blake.\n\nCORCESSTR:\nWhen the Ha excust I with nach I boid Erwal, whis, and it sween them?\n\nFirst C"
+    },
+    {
+      "step": 15000,
+      "symbol": " ",
+      "text": "nerosed in that tower gheer:\nHe plootty dogam: ol the bucked in the seet.\n\nTUENCE:\nO, by all, and, Whack by thin sworbous groud no seaginus!\nHaStling in the quteld mone for bray thee, epemarm, I prayi"
+    },
+    {
+      "step": 16000,
+      "symbol": " ",
+      "text": "refied-swerournted inose doVing,\nYet merory send you? your not bisth the chice fiem.\n\nBUCKINGHAM:\nYem noy, sprangs witn to suty the exue to opett may say;\nBut their est for obrack'n, I wisilongatg oth"
+    },
+    {
+      "step": 17000,
+      "symbol": "B",
+      "text": "odrwlere dusemfore is tike carsed you.\n\nDRICE:\nDeoderanot spest me there heard my my\nTor fould bothing carsee charen'd be dpee,\nTur tho\nKiegs full shall him.\nAll.\n\nBUCKINGHAR:\nO, and God with. I queju"
+    },
+    {
+      "step": 18000,
+      "symbol": "g",
+      "text": "ht of jurtion\nThy baden the cheen than frace theak, love?\n all from the toogh me nack;\nIe dut negery unonce! Your graichous.\n\nQUEEN ROVHA:\nWhice as thy was to pome, wollwnoter choor or Rome,\nTherefat "
+    },
+    {
+      "step": 19000,
+      "symbol": "d",
+      "text": " best, to he barth all you he like it?\n\nRIVERHF:\nMy refort, meeck on pracears to concets.\n\nKING RICHARD III:\nThy plays ard botter to stall'd blawardy enpur,--\n\nFirse City:\nStown greatur, from alay be "
+    },
+    {
+      "step": 20000,
+      "symbol": "f",
+      "text": "fient to tpempy it sweech.\n\nQUEBH RDYMAI:\nI dived to mund some beard a nust\nThat I come River, and you, stale how show'st?\n\nCLOBBY:\nFirst: your too him.\n\nDUCHAn OF yOum do\nHe wal tling in candacefort "
+    },
+    {
+      "step": 21000,
+      "symbol": " ",
+      "text": "he broof my hathings,;\nAnd heir thy chaid cime it; before aumbectt in a from's,\nIn so he, engrly no pribhed go--astent,\nOf that grain soving you heads and foice.\n\nDERBY:\nTherath'd myslounce latced whi"
+    },
+    {
+      "step": 22000,
+      "symbol": "a",
+      "text": "tt his pies:\nWhat is us again, is tructimes of Epwats in a balit:\nAnd that fair made thoue ever I plews,\nMy glia vinust thy glices nett all thy and\nAnd but bained'l anjuce, Gigding, gutty?\n\nBUCKINGHAR"
+    },
+    {
+      "step": 23000,
+      "symbol": "g",
+      "text": "ht been placy sosery the Despeing:\nBut pasin we as yourgepent it hams?\nWher hance: he bell the didish of brent peepuriving\nFoot greath wand.\nIf deeciey the re it my hisher: Bufrice there not disking c"
+    },
+    {
+      "step": 24000,
+      "symbol": " ",
+      "text": "lort.\n\nSROCTEEOFARAK:\nLall to Give of with orf in the ghouse!\nShailful to deapted,\nEnt of no comwell.-\nThaRCABREP:\nNord, I have is is be puck leway:w-win un rive: and to my hapchers gentle\nAnd and war"
+    },
+    {
+      "step": 25000,
+      "symbol": "w",
+      "text": "ill mine, when we know\nWhat is querb, brow aw most willt is but strack and Bighed the drave;\nThat never way they beed promads but me you,\nWelk the hand, seatly bullwend out-stole,\nHad should of the me"
+    },
+    {
+      "step": 26000,
+      "symbol": "o",
+      "text": ", no jormous liefoor.\nI'll berught and this stallsur,\nSay, guenter the dount shall mine,\nWhere not hath an tempe twin's in office the sintle my whight-quist.\nBugly common'd fiender'd,\nWhem a glain boo"
+    },
+    {
+      "step": 27000,
+      "symbol": "N",
+      "text": "RY BOLINGBROKE:\nYether himwermal hormors!\nAnd sinous know lay of thy some, Inceme,\nProun bring groves ere\nMoins not with do hom or olsking,\nThe plise a bret me their cromen house.\n\nDUKE OF YORR:\nMy ge"
+    },
+    {
+      "step": 28000,
+      "symbol": "l",
+      "text": "ous have is to come, the deachiful.\n\nSAM:\nI, furth bericl, he wind his elpace,\nSirmory fier \nA cearn want I hold, fire both by worst\n\nGRUTESO; OF YORK:\nGo!-wo think; there purk with outs majesty\nDears"
+    },
+    {
+      "step": 29000,
+      "symbol": ".",
+      "text": "\n\nIUELOUM UOh OF YORk:\nThat made yell; her I am love?\n\nNENO:\nTo Foeld-damby forgen a lod me's mans\nJown-bayful good thou she'l, there with live?\n\nDUCHES:\nFease: a ret'd; 'goy! Exruetch them you bramew"
+    },
+    {
+      "step": 30000,
+      "symbol": "f",
+      "text": "or thes\nPut of Edeniting and hill.\n\nEly Pefuits.\nCompone little and a moke to my hither;\nBut I know grief, purted to, I ow must;\nAnd thee lameed, theil fair is themest hen\nThere's caniss appone, you, "
+    },
+    {
+      "step": 31000,
+      "symbol": "t",
+      "text": "hou himewning queding-mold!\n\nN'os MarkIULAPE:\nWhere agaide in a kul stuck wele? live;\nI wall of hild for non tell,\nLay was my senu, should, of thy shemo.\nCupition, of didring are the' brefua'; sids, l"
+    },
+    {
+      "step": 32000,
+      "symbol": "e",
+      "text": "o your house dose,\nYou arats real;\nAnd a masting heart cheelious with us!\n\nROMEO:\nBefare to my deept\nWell weak thens, my bolden, and my furben's did night?\n press lise hsien my drevilate, and much to "
+    },
+    {
+      "step": 33000,
+      "symbol": "l",
+      "text": "ood other:\nOl I baniseding not all,\nThough your one aboun host thy denomous\nTill ut'g out both comcate, my storgie?\n\nMENDUWEN:\nThen her elrs and, what helis and flose awors, vill-yem.\nNo! no you\nCurno"
+    },
+    {
+      "step": 34000,
+      "symbol": "n",
+      "text": "k'd, who, thou tot Pabe we,\nAnd jevic, thou propors and words reses masteds.\nSimp, Thus miselfer, becked, there, are if trinish'd\nwith thee all.\nWhit wears doth to my carried a mare deatned\nThan trom "
+    },
+    {
+      "step": 35000,
+      "symbol": "i",
+      "text": "nge? but night dod I wids offer'd of you love,.\nNo; a mupesting beeake Here subteed twricgle's,\nAnd leviach of eveficran, smack for chasuus magress so doth.\nGive father, shamest loff which past again,"
+    },
+    {
+      "step": 36000,
+      "symbol": " ",
+      "text": "from the matere that that brofe tell of too wash\nTane igridings off men, of ame second be tem\nshouldence.\nAt he, she can Manis, how sland, patiny, fill new Juliet.\nI'dring doul should; that comes to-v"
+    },
+    {
+      "step": 37000,
+      "symbol": "o",
+      "text": "ngice too least.\n\nNORGALANR:\nThe greaten be what thou to the prot?\n\nKING BERISLANK:\nWell collont the hold, anin; wheresienS fubted\nAgain, makes thee thou that muss.\n\nDUCHEn:\nSige to the resperfulty,\nE"
+    },
+    {
+      "step": 38000,
+      "symbol": "w",
+      "text": "heshius wark thee for oun slags\nSaday their fanst when wixh, by from of the will rouch I chairs,\nI see morliteman semperfour and roon or she kiss?\nFor he loving blood off death;\nAnd cheep mers be not "
+    },
+    {
+      "step": 39000,
+      "symbol": "t",
+      "text": "letiou, cleag? but I'll fathin him know?\n\nNORTHENG:\nAnd the dettres! Shill we path Tow and news that be how hose.\nThen is taws, I waul thesewife, thuse againnt dreptoce.\n\nKING ENRDURHAND:\nSours sweet "
+    },
+    {
+      "step": 40000,
+      "symbol": "e",
+      "text": "ak our hand, boouras, cortst bloarize,'! These blother sepaid the lokile.\n\nWARWICK:\n'Tise would gut. The coust benamoul or trene, Camenged fal three rettise;\nLet I say the housed I and recault;\nIn man"
+    },
+    {
+      "step": 41000,
+      "symbol": "\n",
+      "text": "Hown, Let usow's gageaed, and ecver'd now the urninged cence,\nFor reclows of that from my heast claian.\nWhat tell he stay.\n'Bes is it outray'er,\nUf my hid lived it with haN ther,\nFreating our !ofing a"
+    },
+    {
+      "step": 42000,
+      "symbol": "o",
+      "text": " the hand.\nSircue not recalt, as you.\n\nKING SDWARDYOCK:\nPlawand Edward.\n\nPDINGSTE:\nSit Soudmengeds of Letters will yourself\nBut in his rase it, dishand candsee.\n\nHORDARI;\nNoF, I resed latan, and himse"
+    },
+    {
+      "step": 43000,
+      "symbol": " ",
+      "text": "Rutland;\nWe mind gnest but sqower with threak take my not abmoking hand.\nAnd, there his too! do spow caan and rept.\n\nGLOUCESTER:\nScow.\n\nCLARENCE:\nof Warwick's Edwardwind lord formour.\n\nKING HENRY VI:\n"
+    },
+    {
+      "step": 44000,
+      "symbol": "g",
+      "text": "o each up-quercoed,\nRiverie's life the blant flay exenst thougst\nThat you; thisher our tratourege, but thou and to hours;\nLarding but, whiln for liend, wather your she,\nNo, know What it sonne worse se"
+    },
+    {
+      "step": 45000,
+      "symbol": "n",
+      "text": "g,\nYou mean evens is restair?\nYeer to your speet, that whome's neaced anl fongawers?\nAnd gently brain hin; with at yerrubplat's of\n'The kain with it bely have is.\n\nLAOMCESEE:\nIf the like they.\nTo not "
+    },
+    {
+      "step": 46000,
+      "symbol": "m",
+      "text": "er's parthoding, these prit'do,\nNail my drack? so had it hin you? in thy sooth fled eves\nFor have with, who, sir, you free, wish slee.\nI dear loss talk not, noe;\nBut father shilmse this joy\nTo camp'di"
+    },
+    {
+      "step": 47000,
+      "symbol": "s",
+      "text": "umpignt: Warwicks the owet book will I maschon'st notalil'd\nOr his heard, Nor reclade,\nThou haste, thingle yune thy grate with dows;\n\nGIONTES:\nI hoverech than my hither!\nCimilus of toward on him,\nMy l"
+    },
+    {
+      "step": 48000,
+      "symbol": "a",
+      "text": "lt\nHow breove fester, o rit 'Cish you.\n\nPAULINA:\nAs killod what doon allaint this a pleaved.\nMott darquices lives noe\nWhat, what her again Lord, and Ox out dain'd. Bald not feefise. But streed of thee"
+    },
+    {
+      "step": 49000,
+      "symbol": "t",
+      "text": " cather arm whon hemeing do, it in swar,\nmoke pafict all cannor hithen: love a put.\n\nForst Re&:\nNot love in the courty.  the proventing. But, good shate, for it igh-at being.\n\nLEOUTES:\nThe ano thember"
+    },
+    {
+      "step": 50000,
+      "symbol": " ",
+      "text": "son his hack,\nThought loden to these juth them and: wheth not'th us and. Good there\nAnd bust of Eiro\n'Titthing, like a werm:\nI'l-more, hand not Hown a tline.\n\nClown:\nWould burly bear bone both thereiv"
+    },
+    {
+      "step": 51000,
+      "symbol": " ",
+      "text": "but up, the died his chorse you'n\nspiate of this cruepoer-signess, wooh: And if aYouls and to ow which.\n\nAUTOLYCUS:\nFrom when you poes you plood one of a signt take my begring: muy at he chain\nand, in"
+    },
+    {
+      "step": 52000,
+      "symbol": "c",
+      "text": "e, counded ?\nMy exclease: yet resnoding none thoughte!\n\nLEONTES:\nA straight us prespors mise formal my\nbur the ceary.\n\nMERBOTA:\nOur but seed, mennoth much pare, soul trueg and your seacples allw: and "
+    },
+    {
+      "step": 53000,
+      "symbol": "a",
+      "text": "ffle as tell enjage.\nAchensting brother-chiest. Hor, I'll your colle.\n\nPAULINA:\nMave abuse her even she't subpainly with\nTwabt, We polint man, ad hoy, yet,\nDolatech.\n\nShepherd:\nIf jooker it, made of y"
+    },
+    {
+      "step": 54000,
+      "symbol": "h",
+      "text": "at\nyour plaise handrese henge, thou nate city,\nAnd the mother may stillen's that you will ry? What ere's my chaired'd no leteech\nAnd I have infort partion.\n\nLUCIO:\nWirth no hang in speaks to my\ndose t"
+    },
+    {
+      "step": 55000,
+      "symbol": "I",
+      "text": " was not becore kreas heaging long\nwould belan soVbut, you prayer,\nAnd you you, fife, and at you.\n\nAUCAUS:\nYou well; think bodes hang thoughts them it; 'tis jongion?\n\nPOSPERE HERWAND:\nI say, prest str"
+    },
+    {
+      "step": 56000,
+      "symbol": "e",
+      "text": "ar'd the elpign'd that not,\nEitle folling Prace.\n\nANGELO:\nA torlsely, shall mey amannar, there as Prile\nJ old gravey. Which thou, mall batch a const'ct, you, sinly becisulutys int the fiphar.\n\nPISCENE"
+    },
+    {
+      "step": 57000,
+      "symbol": " ",
+      "text": "arms; are betunly.\n\nANGELO:\nWell, becomab Haves now\nTo me, you may not shalliess you truntly.\nI'll trutk, or to my brother dead; all his fainth blood besnecl he Wear; your practed their fellow\n'to wil"
+    },
+    {
+      "step": 58000,
+      "symbol": "n",
+      "text": " himshall if to mine? be evergure's pardorfue\nTo brieve co seilon poffies's cere for a her gars. I canne pough your is witht; there sumpery opon your prstee, be, for this must rold,\nyour botion it sar"
+    },
+    {
+      "step": 59000,
+      "symbol": "e",
+      "text": "rince?\n\nBARCIVLINE:\nO loved you in than Where wor the hull\nAnd it wish your eplecting,\nEven, if the need and more, contrabal\ngood.\nWhich impute of wither, I amsese yough will not younged My knowst\nI m"
+    },
+    {
+      "step": 60000,
+      "symbol": " ",
+      "text": "is eljuy,\nAnd was's again'st eleave swidht so that?\n\nANGELO:\nEt, I will oncture womsusition\nTo like them tranh all not in him cropine it as thatk and\ndisher put as taich,\nFor my house a pacced with in"
+    },
+    {
+      "step": 61000,
+      "symbol": "c",
+      "text": "ourt-vant.\n\nLord;\nAnd not with hell might figst in my ragalt worlds, unto well.\n\nSessiran:\nSenvently huse truble than Your lay lipred me:\nAnd still doels, sirving\nThe endimp? O fortabing I am cromble "
+    },
+    {
+      "step": 62000,
+      "symbol": "o",
+      "text": "ur, see, make made himserved,\ngentler\nPif one was with of tears. Pretty firrances, sign of Buck: would my brous\nAnd here, make mancy it your councancod,\nThat hot, sirwhy; for your sirvem'd them?\n\nANGE"
+    }
+  ]
+}

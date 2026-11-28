@@ -1,0 +1,329 @@
+{
+  "model": "RNN",
+  "dataset": "input.txt",
+  "train_seconds": 90.84711260000768,
+  "steps": 62500,
+  "processed_chars": 1000000,
+  "dataset_chars": 1115394,
+  "vocab_size": 65,
+  "seq_length": 16,
+  "hidden_size": 100,
+  "learning_rate": 0.1,
+  "samples": [
+    {
+      "step": 0,
+      "symbol": "F",
+      "text": ",y!pK\n3EHBM'zrJlLHG&l-jBIWqSJTQZWefxn'vkr$atv$Hj,zswAv SKyN.A,ik.DzMvD$TJHQ dHglvoHGiGEJw;ttGzv.xL-IyxKNKHl&JWK-.bdh;sfNeYEgQH$PkmfKWCcs'J,X-DKU\nlIdk?pDTqob vO&gCr&Iw;QEtoZUU?TwmRweNKrBMKzd,vB& xwWshy"
+    },
+    {
+      "step": 1000,
+      "symbol": "I",
+      "text": "cImems\nci, tedges yodd\ndGB h\nVavze\n ,hum Ioh yllthhiAVind reI'as\nfAIMRrasec\nA-eW\nAYcilnl AwaIKAgsdaon s\npso mousNgirtleUtA:\n,ofo zg,dtheiretuusAror wousd\n?usndoedr mat\nGias Keysmm.on hom\noXe t Anrw on"
+    },
+    {
+      "step": 2000,
+      "symbol": "o",
+      "text": "Tnel  on yml ton Aklue as ouruse atar IFsie, s: on shern alfen; thylr tartI Cocthheiceren beom tircpstontilet coroumed douian yhe mo tond ytoThit hage owenl pomasou\n\nOovh? aftwauner yagatey pcet an pe"
+    },
+    {
+      "step": 3000,
+      "symbol": "i",
+      "text": "ne oun dhe't urinus Iwese lu carhe haden per heteeele hetarande fhe le ticer uo, awak n'anvon, torrigle:\nued wher tos-ehve wovims hefe.\n\nSrove sieds iurer:\nWpriors kg-vedthe fsernithet fite ! se ame t"
+    },
+    {
+      "step": 4000,
+      "symbol": "t",
+      "text": "itind, it hild'g'' our cadas ity yid\nChorgm.\n\nYo lo- eceuy candsr nius tite hine cat he leuc\nOlid mime pfrve po siv che pou poople iu nom,i';\nNis Coran novo youcer vehes: han tigp.\n\nI Ives cow copd, h"
+    },
+    {
+      "step": 5000,
+      "symbol": "a",
+      "text": ";\n\nCave te nekl caus bGrewagh,\nCor hure,\n\nCTNIUS:\nLore ce women. vihe\nShens poim\n\nCORUS:\nLius:\nHe?\n\nMOUS:\nMa? thas: wirires.\n\nCeRENIUS:\nThe ghas ramc manr Weacsong yi tou orur! orre!\n\nCORININIUS:\nThe "
+    },
+    {
+      "step": 6000,
+      "symbol": ":",
+      "text": "\njy blathente stong then tou.\n\nMy':\nI he abln:\nHe is, Ir ime py Tigod, I mams his deriep, dt ereth, bumen mat\nLserind;;\nTh! to then ciel.\nl\n: you wemn hassily sisis caafr, mafl Irid, nowe werss- oragg"
+    },
+    {
+      "step": 7000,
+      "symbol": "f",
+      "text": " tout her'seld my mans thay to rabt gerame ouj ath, tor reaRe cWalles serke ne mand y kerme,'s fom tury-d's megend the gpad cohe the wnoud\nThe cort' thou tad nos und -fernn mond to and,\nCand as he end"
+    },
+    {
+      "step": 8000,
+      "symbol": ":",
+      "text": "\nWo.\n\nMENEINIUS:\nCatmer. pod, niken rad the gurt en bo somu, herm.\n\nSikd thas\nSenend?\n\nMENINIUS:\nCo ind asery cole'lusstt tes wasg, soul\nforl I burs Thaldisten?\n\nSIatongsy ho? urreogpu ridches,s, Ro b"
+    },
+    {
+      "step": 9000,
+      "symbol": "i",
+      "text": "ee thisderts youn, to meend Setor thuce math, Co fre nal\nhe, tounrs the oukncy'sir the. us peolatpe da lid thess theels fine itqucn how soye the that tor Pik undeshend, be wis whernay by.\nHo beciswt s"
+    },
+    {
+      "step": 10000,
+      "symbol": " ",
+      "text": "be thetemu winen, in mose heaf, younr thearet, My ticitr,\nAf what suy tuth norsy\nTo peeche for.\n\nFROGLEIDE\nDis thed to rererald afw herese'l inte the goiin: cefroculy beolou to cove. pere the on foun "
+    },
+    {
+      "step": 11000,
+      "symbol": "f",
+      "text": "o mey serhy me'g.\n\nANUR:\nEn:\nTheingandsgnaqy wher cade hey\nthere th I hiltell no komd peakr!\n\nAUYEd\nVLANESTy:\nId buse thar Beatees, by my to.\nTabe of no endan lowt. Murlushir.\nWhithfeteros womkle I wi"
+    },
+    {
+      "step": 12000,
+      "symbol": "t",
+      "text": "ie dstor.:\nFim, angse\nWhy fowh sendt allyrenof ay dome mast;\nwyitond the arpofealont ack rir indy himed, noese.\nHis oy uire cogker cutin, w you, tha he aod onod fotheshas steloupes. Ible\nThatrt tno, s"
+    },
+    {
+      "step": 13000,
+      "symbol": "t",
+      "text": "hive andat mus?\n\nMIMIt Iy\nBus end ss, at CThtweroft, wothe,\nou dale afpy use snoust atho thin macy Halrs lloresh thou the vondiy hy be nor,\nSentemeard the me;\nWic leofang.\n\nAUCS:\nWo yor bers; serce\nTi"
+    },
+    {
+      "step": 14000,
+      "symbol": "N",
+      "text": ":\nNoadint starn ficling aod, by ars the wader thomt the wigtal thes ba cize derind hem.\n\nSTiole, Ef non sos I ad.!\n\nCETh:\nWhes, cor.\nNercene dolk ond, ao dour hetice ofey, to the.\nThes hime ingpreprea"
+    },
+    {
+      "step": 15000,
+      "symbol": " ",
+      "text": "one buUbfi to, en. yo; ard I thas gsedrliat wa hime,\nWhit, deat seingars of avell uf math disy otis peyse meizist,\nI uns Awd uryalj yint lisjad Peoy\nAnd haer ho fromt nond thoud ssanls,\nTo keere\nGo no"
+    },
+    {
+      "step": 16000,
+      "symbol": " ",
+      "text": "afed, guses porpy myod.\nWhove is nousise your is of skeverd, no neitherefo, theiprtign by eferd\nThes yourmever:\nDou king of and so wree cheaverastere yitin, your gucfore?\nThat ou,\nI wo tyouy fane thet"
+    },
+    {
+      "step": 17000,
+      "symbol": "B",
+      "text": "e ir or thet tm-ated and of me, lis verpley my\nSastr ere berme?\n\nII?' lontid, hime thes to perees eves, thay meed ther vilm ly hease'd my um andrrem trobod ins sikire ate whemh an me Begir:\nWhe the is"
+    },
+    {
+      "step": 18000,
+      "symbol": "g",
+      "text": "tausd ofe doube wall,\nAre I thyo graod thinghay the kee do fictes.\nheise, I hy nellw ontafe ry on my ms trenk gith ou tha mind therst of has; hauld have yould thie stou,\nNo mingfant ailunnstntath llat"
+    },
+    {
+      "step": 19000,
+      "symbol": "d",
+      "text": " the to thyo porer ol.-\nMy yoursimtishared lotale as shast carso.\n\nUKTHAR:\nNange,\nAnd-ur thit iion?\nSelvel\nYe me ween's weithon now lcatht.\n\nKiigr biy to\nThe dcorsed.\nHigh  hata oure\nPather.\n\nIOCENI.:"
+    },
+    {
+      "step": 20000,
+      "symbol": "f",
+      "text": "e cice thon tood so Sove hy to ms of vith and and\nSir ely siofe mabl the tald rell Cil!,\nTnat fot this hime wit aint as chati'daats by the loced laceir, my pain hy cove there tn hcoun my lracprat.\n\nFO"
+    },
+    {
+      "step": 21000,
+      "symbol": " ",
+      "text": "shifha-ford;\nI oll be tiy,\nNfour wy myans in be Mictotin my foughe,\nGo blath ted.\nN oror ind on kon thevead'chir't lorgell:\nHe Magcangruvind ay of in thea gite gree with thish tou fretw,\nlit wo ma to "
+    },
+    {
+      "step": 22000,
+      "symbol": "a",
+      "text": "n jepust kee.\n\nFOANG CH:\nWhakerd well aks.\n\nRACENG ARI:\nWede mirs,\nNor.\n\nKING:\nAnd laivele soll, wise:\nAhonsh hat, And lreese 'dfeart me tow with his fou?s!\nNou pe horaly's,\nDhach,\nWhit nomalon keod m"
+    },
+    {
+      "step": 23000,
+      "symbol": "g",
+      "text": "emtengny wheercesemNest;\nArfor noskle titome, perror:\nBe owe the fingtares thee worch hall,\nOr wike sike the roskes teling, I me jond Graderch whoe wifle, is comes:\nI thy olorfin hit\n-plech drare;\nWhi"
+    },
+    {
+      "step": 24000,
+      "symbol": " ",
+      "text": "to davell frumenullsstioljolist of paall Basperevord anpibe oo on tothous burel tres grep bintont Burlat boy thind in Pafe theighay miigh Thar to aellir brot'tw:\nTatt my earle\nOr larmulling,\nWh in wat"
+    },
+    {
+      "step": 25000,
+      "symbol": "w",
+      "text": "uth outhly caof,\nCorl.\n\nLING IF:\n\nAt:\nWhang\nMapttorer thy a joing\nWhord camthe ris st rothint efow Bladats in ting werm, hemes fee, sese is that wese,\nAtand undalg\nLow sofont th'ch and Kear romeed;\nTo"
+    },
+    {
+      "step": 26000,
+      "symbol": "o",
+      "text": "t ear have at mo pillyererly mor-\nKand nour to kser,\nLey\npros , ass on dwane indanenst coating wottrul cedened thound grecend sUalle and sha kanstht,\nTo pryaisess gaves,\nSende fattres theild, solid wa"
+    },
+    {
+      "step": 27000,
+      "symbol": "N",
+      "text": "RS YOLORRDOLERLEOFr POCBESLENL:\nOdo frre dod to the that haspore I ofars-ting.\n\nDURKE::\nYow not vente,\nArt, four mr he ist, bleese noes thour your pried ey your fith wil'd bitht nis alker pisf wiyd mi"
+    },
+    {
+      "step": 28000,
+      "symbol": "l",
+      "text": "e dakl,\nBot and wotssing of wears wil bebwad tell, I cin bace his drus benkat BeghI that io I deis ppen reaing thou the nart lartere spat st elong, shat Larow: jour lamt'g;\nThe on tay lahe daats; and "
+    },
+    {
+      "step": 29000,
+      "symbol": ".",
+      "text": "\n\nThe suand dove, bey, doner at som,\nSo and'sce owinygradt, mo tilk have dind lnod?\n\nSFels chinoued bete is lonk our ulore rease rust, in bowst, the bive that bomall'd toth a shove werth Yilc-prom to "
+    },
+    {
+      "step": 30000,
+      "symbol": "f",
+      "text": "ar mingen steenther ne it thoue to hern Inding\nOf thindithite-Phid's,\nSkerend thee elome to qunadf;\nRote line.\n\nJINGisAt mower deo\nA shat fare ad yey to vate tollong,\nThent lot is come wo hentelnengus"
+    },
+    {
+      "step": 31000,
+      "symbol": "t",
+      "text": "hat Aprar it ate hises indendeth.\nRDpemhtyser birce,\nIwerl theese! tis and, eart.\n\nJUTILII:\nI\nPoavere?\n\nROMMOMEOMEO ROUCET:\nMot loren that of neraindin gorest,\nSlrelgarty, if sraapyyo fary-rind aparcu"
+    },
+    {
+      "step": 32000,
+      "symbol": "e",
+      "text": "nt, mnot harbontywbring heme treat in Lods!\nHee gxofm,\now that yound mind be yous it farpuce;\nYore!\n\nMEUMEO:\nIme, sads tat, Jy the hath you\nEy strepir:\nThim stoud mut grapcas ssace heay a words:!\nA, n"
+    },
+    {
+      "step": 33000,
+      "symbol": "l",
+      "text": "ove corlor:\nBoth O dare; you rayk notid maving this his\n\nAWvo that aaiin?\n\nMETEN:\nThot loo.\nLerints cumcurs have, ackse lece to lllen?, sur harded lice:\nThou as faress me thor.\n\nLENTE:\nThered\nA Ivour "
+    },
+    {
+      "step": 34000,
+      "symbol": "n",
+      "text": "ceon ho hisarst not.\n\nJULIEF:\nYyow his; an do sound beare suen'd, crey'd syou doind tha my of me that sull noll thave to tor pitr ne Ringon, Caten who dowes dirm fhowe stons:\nMy tay ny sfeodly thou if"
+    },
+    {
+      "step": 35000,
+      "symbol": "i",
+      "text": "ng.\nOn ass,\nHes Jiske's wers it thood dall balm anfile me,\nA weay, flead it wer she teald and my\ner to trefe he sownty, fath The sou han noll die, dwuth a me'd hamalderdt;\nO, whar tily, is withed what"
+    },
+    {
+      "step": 36000,
+      "symbol": " ",
+      "text": "the saning a day ton to wrorts's turowing of niat thee wightol falk with be knaiet cove?\n\nThin my hast:\nO's hamen?\nWhat thy with fand; to wrake deay gife,\nAnd fanich the heeve, h, witholy that bely tr"
+    },
+    {
+      "step": 37000,
+      "symbol": "o",
+      "text": " Cortnow:\nThand\nThem;\nAnd stamDe Largion the jpige warte, mors he mu limy theughe a thou buse tha on That nutmaxpses'd in lemese.\nWevin.\n\nLCHAIB:\nPriscull crom'ds faid;\nAnd the Iforingy akrar,\nI witha"
+    },
+    {
+      "step": 38000,
+      "symbol": "w",
+      "text": "he faredt that peatr, come be, reorb he you coul many\nThy wagly\nHored tha fold,\nThe tourd at nee some becore words aghs the sbe hathswa nith him wirdde I not in chabe?\nBe brom sherh willt my af my ros"
+    },
+    {
+      "step": 39000,
+      "symbol": "t",
+      "text": " o't my coling that hitk hearwur the writh,\nAod.\n\nARORIENNI\nMETVDRKE:\nO'd seike eving os I of griath thy shenty mus deat syour seoshous who manour\nThes low wiking tno fore thon, his to no forcbliglou "
+    },
+    {
+      "step": 40000,
+      "symbol": "e",
+      "text": "veses:\nDine not my my hiu shath iterd do dey;\nMat, I woukd so in agrent post I cconch knot of llicker.\n\nARGsI CI Gonch sthoung, thy, voll Mulecis,\nThot monce,\nAs Corournoth do wimse!\nAr dey,\nMortt it "
+    },
+    {
+      "step": 41000,
+      "symbol": "\n",
+      "text": "Ald gil kingy, youl diar sequl hit to quesseed proke liveg.\n\nRIGGY RAST:\nThy to I as we,\nHe him his theio sither ble\nAveartnapy;\nWy guca with ke ce hade soff; of veien, End \nLore, Bothike butlang I mo"
+    },
+    {
+      "step": 42000,
+      "symbol": "o",
+      "text": "ratford it Ede thit the he hom dutch sheaths tikes theick not of thy awe's Edderer wale to arngo?\n\nNRCIV: let, that mafunculs the jood orouch.\nNown come't'd creme met,\nWhoo Bowrrt'd hame be and it hy "
+    },
+    {
+      "step": 43000,
+      "symbol": " ",
+      "text": "the is cisting hase, four, shat, worr wing, orily.\nHy lorqre thit menour bath be fefot, treires anall seickest and afm,\nThet ffows conus my weth shawnot, do bloul ullir o to myother your;\nThat Fioyt m"
+    },
+    {
+      "step": 44000,
+      "symbol": "g",
+      "text": "ros ave to chour a teon, yor, enoughero thood thing that heel:\nThat pay,\nThe proth, to un't, wears brusch.\n\nMLARER ERET:\nMorcher uas, bees urfor my ou mune hiakup fourt, shay liect I and mory frome ma"
+    },
+    {
+      "step": 45000,
+      "symbol": "n",
+      "text": "t,\nWemeldm thou that anding wo ans, youg, paim lorus you you spond heevetho Rig, I gan;\nGorieth!\n\nLAXENPRI VEMES:\nwim, boy\nNous and neg\nPotsist thed and teng to frown, rostonund:\nArming ouwnact:\nHall "
+    },
+    {
+      "step": 46000,
+      "symbol": "m",
+      "text": "e!\nCoiply ret, betser usteinged to uxss ing myitt ald, wale have brechien you, be reghir thookns.\n\nCAMIOLENGLEENENXE:\nArf then tim werTrede.\n\nGLOUCES:\nBut come he best ast yeses coning poves? encpid r"
+    },
+    {
+      "step": 47000,
+      "symbol": "s",
+      "text": "eames on meace, liglold see le dormalst, to sere the larper sthivecont; blewlingy not vere toteld:\nSor riek:\nPestssine is ture fugsey but for,\nLens have, meny his the tait see, not, I ais, boch Gortin"
+    },
+    {
+      "step": 48000,
+      "symbol": "a",
+      "text": "st;\nTo the'\nShe and mee,\nTay\nSad so, and of but shichers or hleaws thine,\nWhat sigh\nA prilt.\n\nGLOUTINEE:\nDt boveseld then foes bey thou now wo keed wello, vore'd beenl ine hean sheen gea:! Mow a hart,"
+    },
+    {
+      "step": 49000,
+      "symbol": "t",
+      "text": "em With. The?\nThe mertart!\n\nRONTENTES:\nBut be eon the jis suds me to as in lords ano dike;\nCert Buser and and must the frows.\n\nCLINTES: paen the eroTny I shous, Then stit?!\n\nA, InE\nNo have yeran but o"
+    },
+    {
+      "step": 50000,
+      "symbol": " ",
+      "text": "was ack fitir net gais thoign on the ely he thoucgard''s tor blist, govespes.:\nIr O?\n\nPRINS:\nI, in heaifoig\nHeses hum with unstervome of and him you sopd if hone prect,ss ried, fass ged shemante,\nI so"
+    },
+    {
+      "step": 51000,
+      "symbol": " ",
+      "text": "my, agals but me have.\n-\nSullald, a nor enpofe thenfeln, mares treecistion, I thet.\n\nCUSer th, and ave no miseour\nusser\n's bess and, cus Fot in anre hanh sials co lir:---of\nal if,\nTomt whall' me sor,,"
+    },
+    {
+      "step": 52000,
+      "symbol": "c",
+      "text": "h aldurf\nshos me me yese fore; pDeronsur of\nWhon and be tore, sere I 'd swese faal paise anfordemald, out belion's co er a cand sthis the theelt his pree crace ty sherire a nong oon onous there on tay"
+    },
+    {
+      "step": 53000,
+      "symbol": "a",
+      "text": "nver should sie\nOF catin!\nI--s hear your wastod tomer.\nAn to for, on ucablas dutut; vore,\nShat promtarse by youch then a Thenlisey londs you\n swrrolk byrals;\nThe vecm\nWhich treatherd nees,\nSo heed.\n\nP"
+    },
+    {
+      "step": 54000,
+      "symbol": "h",
+      "text": "as lull froof it pimy the cone hastery be starmetrin, wealie buth?\nTo the maon dosk.\n\nLIONTEOLEO:\nBot will you my and syarrien no klest, you is niteg\nIs an to Mad:\nO, I love chasthy and sin: voran, ne"
+    },
+    {
+      "step": 55000,
+      "symbol": "I",
+      "text": "\nMaty lourd be our?-\nFreoll wharns,\nAs be worde rows!\n\nCUMIO:\nIs you thet I deove, save ledtenjen your day not a work saan?\n\nfeay afouf that theet.\nI\nO:\nAst, thor in Hane a The a phopbesten: in in you"
+    },
+    {
+      "step": 56000,
+      "symbol": "e",
+      "text": "n this your afe, Atio to be\nAack in wiNiont.\nCo all foon shenint,\nAw shithes lonfoor your tollt the meaat's, I liechy fronin:\nWhe belain to be hour foan, deoved heeve and that woll; shicane baco hoow "
+    },
+    {
+      "step": 57000,
+      "symbol": " ",
+      "text": "co be tood, omfor, mo\nEd meme: and Manturum\nAnd his an the co ladtt,\nDorththo paringt nay, ay anmened, in frier be musmens aut marha fer; amive and ris not shest be:\nA toeld, found yom sitered rrace w"
+    },
+    {
+      "step": 58000,
+      "symbol": "n",
+      "text": " thenodrd liton:\nThe los you bonkst:\nThe duop:\nutling.\n\nCioks arnthis.\nTe\nWhingno will bess\nacpallinnd no ghare's have it aluth thee herpuse fitath musteling?\n\nSive ins goed.\n\nDUETWYOTTELONTONTIL:\nISe"
+    },
+    {
+      "step": 59000,
+      "symbol": "e",
+      "text": "ttonce!\n\nMENRCA:\nHo tnould bander:\nAus unace: you mies his tolle hiv,\nAm\nI ward spoonimed\nNo yruthseren dugevernce will it thaserve!\nWheu,\nI wher ros not gound, butte\nThee I fom you.\n\nDUKE VI\nDUK:\n-no"
+    },
+    {
+      "step": 60000,
+      "symbol": " ",
+      "text": "my coon's is ands rewince lole weorns Perjere\nbuw at hamp,\nTo worlmaic ove steen fer prilke:\nThe venfuns ofr ate offof.\nFyo's plome mior my afe.\n\nDUCIELA:\nPraalnow,\nSust. goteded and that ate protked "
+    },
+    {
+      "step": 61000,
+      "symbol": "c",
+      "text": "ond, at, ayds a dopher werill a breviglll she repond in cay hy jure!\nFieies aldemmy\nuck, and Prepewe sear head prencacltatnning no lork is a? Ipere:\nVer sid:\nBy Hise wei maninctes: kour is herwster wo"
+    },
+    {
+      "step": 62000,
+      "symbol": "o",
+      "text": "us! stadp kse\nyoul you in't come, thene, imters bryour sear's ward,\nBrathing of ana heat:\nMuse weate to bradter, not will frixf a't\nLood\nThake; my sather mames.\nWill For fiathing fullent hill qur pato"
+    }
+  ]
+}
